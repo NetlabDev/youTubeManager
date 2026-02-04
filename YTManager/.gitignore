@@ -1,0 +1,25 @@
+﻿.vs/
+bin/
+obj/
+.sln
+# Uncomment if using NuGet packages
+#packages/
+# Building the solution folders
+SolutionItems/
+Turkey_2018_x64/
+Turkey_2018_x86/
+Turkey_2019_x64/
+Turkey_2019_x86/
+Turkey_2020_x64/
+Turkey_2020_x86/
+Turkey_2021_x64/
+Turkey_2021_x86/
+Turkey_2022_x64/
+Turkey_2022_x86/
+*.user
+*.suo
+*.cache
+*.pdb
+
+# Rider
+.idea/
